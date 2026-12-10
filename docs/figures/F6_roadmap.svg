@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="716.606719pt" height="219.853pt" viewBox="0 0 716.606719 219.853" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-10T12:15:34.405986</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 219.853 
+L 716.606719 219.853 
+L 716.606719 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 252.72 195.861 
+L 699.12 195.861 
+L 699.12 29.541 
+L 252.72 29.541 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 530.856986 188.301 
+L 699.12 188.301 
+L 699.12 177.752163 
+L 530.856986 177.752163 
+z
+" clip-path="url(#p954c8867f4)" style="fill: #2f6b3a"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 428.676164 170.719605 
+L 542.889863 170.719605 
+L 542.889863 160.170767 
+L 428.676164 160.170767 
+z
+" clip-path="url(#p954c8867f4)" style="fill: #3f8f4e"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 338.725479 153.138209 
+L 440.709041 153.138209 
+L 440.709041 142.589372 
+L 338.725479 142.589372 
+z
+" clip-path="url(#p954c8867f4)" style="fill: #2a6fdb"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 326.692603 135.556814 
+L 350.561096 135.556814 
+L 350.561096 125.007977 
+L 326.692603 125.007977 
+z
+" clip-path="url(#p954c8867f4)" style="fill: #8e7cc3"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 296.511781 117.975419 
+L 326.692603 117.975419 
+L 326.692603 107.426581 
+L 296.511781 107.426581 
+z
+" clip-path="url(#p954c8867f4)" style="fill: #8e7cc3"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 296.511781 100.394023 
+L 326.692603 100.394023 
+L 326.692603 89.845186 
+L 296.511781 89.845186 
+z
+" clip-path="url(#p954c8867f4)" style="fill: #8e7cc3"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 284.478904 82.812628 
+L 296.511781 82.812628 
+L 296.511781 72.263791 
+L 284.478904 72.263791 
+z
+" clip-path="url(#p954c8867f4)" style="fill: #b8a9de"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 266.725479 65.231233 
+L 290.396712 65.231233 
+L 290.396712 54.682395 
+L 266.725479 54.682395 
+z
+" clip-path="url(#p954c8867f4)" style="fill: #b8a9de"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 260.610411 47.649837 
+L 278.363836 47.649837 
+L 278.363836 37.101 
+L 260.610411 37.101 
+z
+" clip-path="url(#p954c8867f4)" style="fill: #d9b98c"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m31d2ab470d" d="M 0 0 
+L 0 3.5 
+" style="stroke: #10231c; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m31d2ab470d" x="266.725479" y="195.861" style="fill: #10231c; stroke: #10231c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 9px; font-family: 'Archivo'; text-anchor: middle; fill: #10231c" x="266.725479" y="210.763" transform="rotate(-0 266.725479 210.763)">2027</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m31d2ab470d" x="338.725479" y="195.861" style="fill: #10231c; stroke: #10231c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 9px; font-family: 'Archivo'; text-anchor: middle; fill: #10231c" x="338.725479" y="210.763" transform="rotate(-0 338.725479 210.763)">2028</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m31d2ab470d" x="410.92274" y="195.861" style="fill: #10231c; stroke: #10231c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 9px; font-family: 'Archivo'; text-anchor: middle; fill: #10231c" x="410.92274" y="210.763" transform="rotate(-0 410.92274 210.763)">2029</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m31d2ab470d" x="482.92274" y="195.861" style="fill: #10231c; stroke: #10231c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 9px; font-family: 'Archivo'; text-anchor: middle; fill: #10231c" x="482.92274" y="210.763" transform="rotate(-0 482.92274 210.763)">2030</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m31d2ab470d" x="554.92274" y="195.861" style="fill: #10231c; stroke: #10231c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 9px; font-family: 'Archivo'; text-anchor: middle; fill: #10231c" x="554.92274" y="210.763" transform="rotate(-0 554.92274 210.763)">2031</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m31d2ab470d" x="626.92274" y="195.861" style="fill: #10231c; stroke: #10231c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 9px; font-family: 'Archivo'; text-anchor: middle; fill: #10231c" x="626.92274" y="210.763" transform="rotate(-0 626.92274 210.763)">2032</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m31d2ab470d" x="699.12" y="195.861" style="fill: #10231c; stroke: #10231c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 9px; font-family: 'Archivo'; text-anchor: middle; fill: #10231c" x="699.12" y="210.763" transform="rotate(-0 699.12 210.763)">2033</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="line2d_8">
+    <path d="M 263.372055 195.861 
+L 263.372055 29.541 
+" clip-path="url(#p954c8867f4)" style="fill: none; stroke: #ff6b35; stroke-linecap: square"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 252.72 195.861 
+L 699.12 195.861 
+" style="fill: none; stroke: #10231c; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7px; font-family: 'Archivo'; text-anchor: end" x="528.489863" y="185.364581" transform="rotate(-0 528.489863 185.364581)">Monitoring, maintenance, transfer to other streets</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 7px; font-family: 'Archivo'; text-anchor: end" x="426.309041" y="167.783186" transform="rotate(-0 426.309041 167.783186)">Construction S3 then S2, S1 (in phases)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7px; font-family: 'Archivo'; text-anchor: end" x="336.358356" y="150.201791" transform="rotate(-0 336.358356 150.201791)">Planning: utility survey, design, heritage and tree permits, funding</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7px; font-family: 'Archivo'; text-anchor: end" x="324.325479" y="132.620395" transform="rotate(-0 324.325479 132.620395)">Evaluation, adjustment, council decision</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7px; font-family: 'Archivo'; text-anchor: end" x="294.144658" y="115.039" transform="rotate(-0 294.144658 115.039)">Observation, repeat counts, feedback events</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7px; font-family: 'Archivo'; text-anchor: end" x="294.144658" y="97.457605" transform="rotate(-0 294.144658 97.457605)">Pilot live on S3: planters, benches, bike corrals</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7px; font-family: 'Archivo'; text-anchor: end" x="282.111781" y="79.876209" transform="rotate(-0 282.111781 79.876209)">Baseline counts: parking occupancy, pedestrians, cyclists, temperature, survey</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7px; font-family: 'Archivo'; text-anchor: end" x="264.358356" y="62.294814" transform="rotate(-0 264.358356 62.294814)">Pilot preparation: permits (special use, traffic order), partners, materials</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7px; font-family: 'Archivo'; text-anchor: end" x="258.243288" y="44.713419" transform="rotate(-0 258.243288 44.713419)">Interim + final presentation, field measurement, stakeholder talks</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 6.5px; font-family: 'Archivo'; text-anchor: start; fill: #ff6b35" x="278.363836" y="42.375419" transform="rotate(-0 278.363836 42.375419)">Interim presentation 15 Dec 2026</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Archivo'; text-anchor: start; fill: #10231c" x="7.2" y="15.541" transform="rotate(-0 7.2 15.541)">Implementation roadmap: test first, build later (proposed timeline)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p954c8867f4">
+   <rect x="252.72" y="29.541" width="446.4" height="166.32"/>
+  </clipPath>
+ </defs>
+</svg>

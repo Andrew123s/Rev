@@ -479,7 +479,7 @@ function buildMode(mode) {
   for (const lane of seg2[mode]) {
     const div = document.createElement('div');
     div.className = 'lane-label zone-' + lane.use;
-    div.innerHTML = `<b>${lane.width.toFixed(2)} m</b><span>${SHORT[lane.use]}</span>`;
+    div.innerHTML = `<b>${lane.width.toFixed(2)} m</b><span>${mode === 'pilot' && lane.use === 'green' ? 'pilot: planters' : SHORT[lane.use]}</span>`;
     const p = seg2.poly.at(sLab + lane.i * 7);
     const o = (lane.a + lane.b) / 2;
     const obj = new CSS2DObject(div);
@@ -820,8 +820,8 @@ const views = {
   aerial: () => { const c = W(37, 3, 0); return { pos: c.clone().add(new THREE.Vector3(0, 400, 0.6)), target: c }; },
   street: () => {
     const seg = segs[1], lanes = seg[state.mode], l = lanes[lanes.length - 1];
-    const o = (l.a + l.b) / 2, p = seg.poly.at(40), q = seg.poly.at(80);
-    return { pos: W(p.x + p.nx * o, p.y + p.ny * o, 1.7), target: W(q.x + q.nx * (o + 2), q.y + q.ny * (o + 2), 1.5) };
+    const o = (l.a + l.b) / 2 + 0.4, p = seg.poly.at(30), q = seg.poly.at(75);
+    return { pos: W(p.x + p.nx * o, p.y + p.ny * o, 1.7), target: W(q.x + q.nx * (o + 6), q.y + q.ny * (o + 6), 1.2) };
   },
   bike: () => {
     const seg = segs[2], c = seg[state.mode][2], mid = (c.a + c.b) / 2, o = mid - c.width / 4 - 0.35;
@@ -849,7 +849,7 @@ function placeCutLabels() {
   for (const lane of seg[state.mode]) {
     const div = document.createElement('div');
     div.className = 'lane-label zone-' + lane.use;
-    div.innerHTML = `<b>${lane.width.toFixed(2)} m</b><span>${SHORT[lane.use]}</span>`;
+    div.innerHTML = `<b>${lane.width.toFixed(2)} m</b><span>${state.mode === 'pilot' && lane.use === 'green' ? 'pilot: planters' : SHORT[lane.use]}</span>`;
     const o = (lane.a + lane.b) / 2;
     const obj = new CSS2DObject(div);
     obj.position.copy(W(p.x + p.nx * o, p.y + p.ny * o, lane.i % 2 ? 0.4 : 3.2));
@@ -884,8 +884,8 @@ function setCut(pct) {
   cutFrame.position.copy(pt);
   cutFrame.quaternion.setFromUnitVectors(new THREE.Vector3(0, 0, 1), n);
   // look at the cut face from the removed side
-  const back = pt.clone().addScaledVector(n, -55).add(new THREE.Vector3(0, 16, 0));
-  camAnim = { p0: camera.position.clone(), t0: controls.target.clone(), p1: back, t1: pt.clone().add(new THREE.Vector3(0, 4, 0)), k: 0, start: performance.now() };
+  const back = pt.clone().addScaledVector(n, -30).add(new THREE.Vector3(0, 9, 0));
+  camAnim = { p0: camera.position.clone(), t0: controls.target.clone(), p1: back, t1: pt.clone().add(new THREE.Vector3(0, 3, 0)), k: 0, start: performance.now() };
 }
 
 function wireUI() {
