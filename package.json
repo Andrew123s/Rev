@@ -1,0 +1,24 @@
+{
+  "name": "go-goerlitz-go",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Go-Görlitz-Go: interactive 3D simulation of a sponge street and sustainable mobility concept for Hospitalstraße, Görlitz (student project, TU Dresden / IHI Zittau)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/archivo": "^5.3.1",
+    "@fontsource/archivo-black": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}

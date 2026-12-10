@@ -1,0 +1,31 @@
+# dependencies and build output
+node_modules/
+dist/
+.vite/
+
+# environment and secrets (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# deployment metadata
+.vercel/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# logs
+*.log
+npm-debug.log*

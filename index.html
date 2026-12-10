@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="Go-Görlitz-Go: interactive 3D simulation of a sponge street and sustainable mobility concept for Hospitalstraße, Görlitz." />
+    <meta name="theme-color" content="#10231c" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Go-Görlitz-Go · 3D street simulation, Hospitalstraße Görlitz</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene" aria-label="3D model of Hospitalstraße"></canvas>
+      <div id="labels"></div>
+
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div>
+            <h1>Go-Görlitz-Go</h1>
+            <p>Hospitalstraße as a sponge street · interactive 3D simulation</p>
+          </div>
+        </div>
+        <nav class="modes" role="tablist" aria-label="Scenario">
+          <button role="tab" data-mode="existing">Today</button>
+          <button role="tab" data-mode="pilot">Pilot 2027</button>
+          <button role="tab" data-mode="proposed" class="active">Proposed</button>
+        </nav>
+        <button id="aboutBtn" class="ghost" aria-label="About and sources">Sources</button>
+      </header>
+
+      <aside class="panel" id="panel">
+        <button class="panel-toggle" id="panelToggle" aria-expanded="true">Layers &amp; views</button>
+        <div class="panel-body">
+          <section>
+            <h2>Views</h2>
+            <div class="chips">
+              <button data-view="overview">Overview</button>
+              <button data-view="street">Pedestrian eye</button>
+              <button data-view="bike">Cyclist</button>
+              <button data-view="axis">Street axis</button>
+              <button data-view="aerial">Plan</button>
+            </div>
+          </section>
+          <section>
+            <h2>Layers</h2>
+            <label><input type="checkbox" data-layer="trees" checked /> Trees &amp; planting</label>
+            <label><input type="checkbox" data-layer="sponge" checked /> Rain gardens</label>
+            <label><input type="checkbox" data-layer="underground" /> Sponge layer (underground)</label>
+            <label><input type="checkbox" data-layer="cars" checked /> Parked cars</label>
+            <label><input type="checkbox" data-layer="bikes" checked /> Bike parking</label>
+            <label><input type="checkbox" data-layer="agents" checked /> People moving</label>
+            <label><input type="checkbox" data-layer="zones" /> Road-space colours</label>
+            <label><input type="checkbox" data-layer="labels" checked /> Labels</label>
+            <label><input type="checkbox" data-layer="rain" /> Rain shower</label>
+            <label><input type="checkbox" data-layer="buildings" checked /> Buildings</label>
+          </section>
+          <section>
+            <h2>Cross-section</h2>
+            <button id="sectionBtn" class="wide">Open dimensioned cross-section</button>
+            <label class="range">Section cut <input type="range" id="cut" min="0" max="100" value="0" /></label>
+          </section>
+        </div>
+      </aside>
+
+      <section class="stats" id="stats" aria-live="polite"></section>
+      <div class="info" id="info" hidden>
+        <button class="close" id="infoClose" aria-label="Close">×</button>
+        <div id="infoBody"></div>
+      </div>
+
+      <div class="modal" id="sectionModal" hidden>
+        <div class="modal-card wide">
+          <button class="close" data-close aria-label="Close">×</button>
+          <h2>Typical cross-section, Hospitalstraße (nominal 14.10 m; OSM-derived widths 13.4 to 16.1 m, median 13.7 to 14.7 m per segment)</h2>
+          <p class="note">Facade-to-facade widths derived from OpenStreetMap building footprints (75 samples every 4 m). In the 3D model each section is fitted to the local width by adjusting both sidewalks equally. The split of today's street is an assumption until we tape-measure it on site. Standards: sidewalk 2.50 m regular width, 1.80 m clear for two wheelchairs passing (RASt 06, DIN 18040-3); tree pit at least 12 m³ root space and 6 m² open surface (FLL).</p>
+          <div id="sectionSvg"></div>
+        </div>
+      </div>
+
+      <div class="modal" id="aboutModal" hidden>
+        <div class="modal-card">
+          <button class="close" data-close aria-label="Close">×</button>
+          <h2>About this simulation</h2>
+          <p>Student project for the module <em>Ecological and Revitalizing Urban Transformation</em> (UWMRN 2.7 / ESS 2.27), TU Dresden / IHI Zittau, winter semester 2026/27. Interim stage: designs are concepts, not approved plans.</p>
+          <h3>What is measured and what is assumed</h3>
+          <ul>
+            <li><b>From data:</b> street centreline, length (about 399 m in three segments), building footprints and levels, tram crossing: OpenStreetMap, extracted 10 Dec 2026. Facade-to-facade width 13.4 to 16.1 m (median 13.7 / 13.9 / 14.7 m per segment) calculated from those footprints.</li>
+            <li><b>From data:</b> parking both sides, paid Mon to Sat 9 to 19, residents exempt; Zone 30; no cycle lanes; no mapped street trees (OpenStreetMap tags).</li>
+            <li><b>Assumed:</b> split of today's sidewalks, parking lanes and carriageway; building heights (levels × 3.5 m); number of parked cars shown.</li>
+            <li><b>Proposed:</b> everything shown in "Pilot 2027" and "Proposed".</li>
+          </ul>
+          <h3>Sources</h3>
+          <ul class="small">
+            <li>Map data © OpenStreetMap contributors, ODbL.</li>
+            <li>Stadt Görlitz / die STEG (2025): SEKO "Lebendige Mitte", Vertiefungskonzept Westliche Gründerzeit (model project for parking, greening and accessibility in Hospitalstraße).</li>
+            <li>FGSV: RASt 06; ERA 2010. DIN 18040-3:2014. FLL: Empfehlungen für Baumpflanzungen Teil 2 (2010).</li>
+            <li>Climate: Görlitz 1991–2020 normal precipitation 693 mm per year.</li>
+          </ul>
+          <p class="small">Code: <a href="https://github.com/Andrew123s/Rev" target="_blank" rel="noopener">github.com/Andrew123s/Rev</a></p>
+        </div>
+      </div>
+
+      <div class="loading" id="loading"><span></span>Loading Hospitalstraße…</div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,1736 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-10T10:34:28Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 4268183,
+  "bounds": {
+    "minlat": 51.1518718,
+    "minlon": 14.9802325,
+    "maxlat": 51.1527697,
+    "maxlon": 14.9820348
+  },
+  "geometry": [
+    { "lat": 51.1518718, "lon": 14.9802325 },
+    { "lat": 51.1524289, "lon": 14.9813420 },
+    { "lat": 51.1527200, "lon": 14.9819349 },
+    { "lat": 51.1527697, "lon": 14.9820348 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxspeed:type": "DE:urban",
+    "name": "Krölstraße",
+    "oneway": "no",
+    "parking:left": "no",
+    "parking:left:restriction": "no_parking",
+    "parking:left:traffic_sign": "DE:286",
+    "parking:right": "lane",
+    "parking:right:access": "private",
+    "parking:right:orientation": "parallel",
+    "parking:right:restriction": "no_parking;no @ residents",
+    "parking:right:traffic_sign": "DE:286,1020-32",
+    "parking:right:zone": "BP",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4269448,
+  "bounds": {
+    "minlat": 51.1496959,
+    "minlon": 14.9709366,
+    "maxlat": 51.1509215,
+    "maxlon": 14.9747570
+  },
+  "geometry": [
+    { "lat": 51.1509215, "lon": 14.9709366 },
+    { "lat": 51.1508923, "lon": 14.9710302 },
+    { "lat": 51.1508860, "lon": 14.9710504 },
+    { "lat": 51.1508752, "lon": 14.9710849 },
+    { "lat": 51.1508588, "lon": 14.9711382 },
+    { "lat": 51.1500889, "lon": 14.9736294 },
+    { "lat": 51.1500636, "lon": 14.9737080 },
+    { "lat": 51.1499133, "lon": 14.9741530 },
+    { "lat": 51.1497856, "lon": 14.9745164 },
+    { "lat": 51.1496959, "lon": 14.9747570 }
+  ],
+  "tags": {
+    "cycleway:both": "lane",
+    "cycleway:both:lane": "advisory",
+    "destination:colour:forward": ";white;white",
+    "destination:country:forward": "PL;;",
+    "destination:forward": "Zgorzelec;Zentrum;Bahnhof",
+    "destination:symbol:forward": ";;train_station",
+    "highway": "secondary",
+    "lane_markings": "no",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxspeed:type": "DE:urban",
+    "name": "Bahnhofstraße",
+    "parking:both": "street_side",
+    "parking:both:fee": "no",
+    "parking:both:orientation": "parallel",
+    "ref": "S 125",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4269476,
+  "bounds": {
+    "minlat": 51.1488161,
+    "minlon": 14.9774124,
+    "maxlat": 51.1505041,
+    "maxlon": 14.9790927
+  },
+  "geometry": [
+    { "lat": 51.1505041, "lon": 14.9774124 },
+    { "lat": 51.1504377, "lon": 14.9774821 },
+    { "lat": 51.1504087, "lon": 14.9775125 },
+    { "lat": 51.1497481, "lon": 14.9782060 },
+    { "lat": 51.1488161, "lon": 14.9790927 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "maxspeed:type": "DE:zone30",
+    "name": "Leipziger Straße",
+    "name:etymology:wikidata": "Q2079",
+    "parking:both": "lane",
+    "parking:both:authentication:disc": "yes @ (Mo-Fr 09:00-17:00)",
+    "parking:both:markings": "no",
+    "parking:both:maxstay": "2 hours @ (Mo-Fr 09:00-17:00);no @ residents",
+    "parking:both:orientation": "parallel",
+    "parking:both:traffic_sign": "DE:314,1040-32,1042-33,1020-32",
+    "parking:both:zone": "LP",
+    "sidewalk": "both",
+    "sidewalk:left:surface": "sett",
+    "sidewalk:right:surface": "paving_stones",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4269483,
+  "bounds": {
+    "minlat": 51.1502027,
+    "minlon": 14.9806907,
+    "maxlat": 51.1511833,
+    "maxlon": 14.9827051
+  },
+  "geometry": [
+    { "lat": 51.1511833, "lon": 14.9806907 },
+    { "lat": 51.1506333, "lon": 14.9818209 },
+    { "lat": 51.1502533, "lon": 14.9826018 },
+    { "lat": 51.1502337, "lon": 14.9826412 },
+    { "lat": 51.1502299, "lon": 14.9826493 },
+    { "lat": 51.1502027, "lon": 14.9827051 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "maxspeed:type": "DE:zone30",
+    "name": "Hospitalstraße",
+    "parking:both": "lane",
+    "parking:both:authentication:ticket": "yes",
+    "parking:both:fee": "yes @ (Mo-Sa 09:00-19:00)",
+    "parking:both:maxstay": "4 hours @ (Mo-Sa 09:00-19:00);no @ residents",
+    "parking:both:orientation": "parallel",
+    "parking:both:traffic_sign": "DE:314,1053-31,1020-32",
+    "parking:both:zone": "BP",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 10239248,
+  "bounds": {
+    "minlat": 51.1525962,
+    "minlon": 14.9748140,
+    "maxlat": 51.1531115,
+    "maxlon": 14.9753155
+  },
+  "geometry": [
+    { "lat": 51.1531115, "lon": 14.9748140 },
+    { "lat": 51.1525962, "lon": 14.9753155 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "maxspeed:type": "DE:zone30",
+    "name": "Leipziger Straße",
+    "name:etymology:wikidata": "Q2079",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "sidewalk:left:surface": "grass",
+    "sidewalk:right:surface": "paving_stones",
+    "surface": "sett"
+  }
+},
+{
+  "type": "way",
+  "id": 10239250,
+  "bounds": {
+    "minlat": 51.1522971,
+    "minlon": 14.9753155,
+    "maxlat": 51.1525962,
+    "maxlon": 14.9756318
+  },
+  "geometry": [
+    { "lat": 51.1522971, "lon": 14.9756318 },
+    { "lat": 51.1525962, "lon": 14.9753155 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "maxspeed:type": "DE:zone30",
+    "name": "Leipziger Straße",
+    "name:etymology:wikidata": "Q2079",
+    "oneway": "no",
+    "parking:left": "no",
+    "parking:left:restriction": "no_parking",
+    "parking:right": "lane",
+    "parking:right:fee": "no",
+    "parking:right:orientation": "parallel",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "sett",
+    "surface": "sett",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 10239253,
+  "bounds": {
+    "minlat": 51.1525962,
+    "minlon": 14.9753155,
+    "maxlat": 51.1531660,
+    "maxlon": 14.9754606
+  },
+  "geometry": [
+    { "lat": 51.1525962, "lon": 14.9753155 },
+    { "lat": 51.1531106, "lon": 14.9754468 },
+    { "lat": 51.1531660, "lon": 14.9754606 }
+  ],
+  "tags": {
+    "cycleway": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "maxspeed:type": "DE:zone30",
+    "name": "Leipziger Straße",
+    "name:etymology:wikidata": "Q2079",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "parking:left": "no",
+    "parking:left:restriction": "no_parking",
+    "parking:right": "lane",
+    "parking:right:fee": "no",
+    "parking:right:orientation": "parallel",
+    "sidewalk": "both",
+    "surface": "sett"
+  }
+},
+{
+  "type": "way",
+  "id": 10239265,
+  "bounds": {
+    "minlat": 51.1485374,
+    "minlon": 14.9780870,
+    "maxlat": 51.1494400,
+    "maxlon": 14.9810421
+  },
+  "geometry": [
+    { "lat": 51.1494400, "lon": 14.9810421 },
+    { "lat": 51.1491727, "lon": 14.9804464 },
+    { "lat": 51.1490589, "lon": 14.9800935 },
+    { "lat": 51.1488478, "lon": 14.9792227 },
+    { "lat": 51.1488161, "lon": 14.9790927 },
+    { "lat": 51.1487028, "lon": 14.9786828 },
+    { "lat": 51.1486527, "lon": 14.9785014 },
+    { "lat": 51.1485374, "lon": 14.9780870 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "maxspeed:type": "DE:zone30",
+    "name": "Salomonstraße",
+    "parking:left": "no",
+    "parking:left:restriction": "no_parking",
+    "parking:left:traffic_sign": "DE:286",
+    "parking:right": "street_side",
+    "parking:right:authentication:ticket": "yes",
+    "parking:right:fee": "yes @ (Mo-Sa 09:00-19:00)",
+    "parking:right:maxstay": "4 hours @ (Mo-Sa 09:00-19:00);no @ residents",
+    "parking:right:orientation": "parallel",
+    "parking:right:traffic_sign": "DE:314,1053-31,1020-32",
+    "parking:right:zone": "DS/LP",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "sett",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 10239268,
+  "bounds": {
+    "minlat": 51.1494400,
+    "minlon": 14.9789662,
+    "maxlat": 51.1512356,
+    "maxlon": 14.9810421
+  },
+  "geometry": [
+    { "lat": 51.1494400, "lon": 14.9810421 },
+    { "lat": 51.1499399, "lon": 14.9804671 },
+    { "lat": 51.1505206, "lon": 14.9798000 },
+    { "lat": 51.1511494, "lon": 14.9790667 },
+    { "lat": 51.1511721, "lon": 14.9790402 },
+    { "lat": 51.1512356, "lon": 14.9789662 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "maxspeed:type": "DE:zone30",
+    "name": "Dresdener Straße",
+    "parking:both": "lane",
+    "parking:both:authentication:ticket": "yes",
+    "parking:both:fee": "yes @ (Mo-Sa 09:00-19:00);no @ residents",
+    "parking:both:maxstay": "4 hours @ (Mo-Sa 09:00-19:00);no @ residents",
+    "parking:both:orientation": "parallel",
+    "parking:both:traffic_sign": "DE:314,1053-31,1020-32",
+    "parking:both:zone": "DS;LP",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 25587408,
+  "bounds": {
+    "minlat": 51.1494400,
+    "minlon": 14.9810421,
+    "maxlat": 51.1501176,
+    "maxlon": 14.9826322
+  },
+  "geometry": [
+    { "lat": 51.1494400, "lon": 14.9810421 },
+    { "lat": 51.1494634, "lon": 14.9810945 },
+    { "lat": 51.1494639, "lon": 14.9810957 },
+    { "lat": 51.1498353, "lon": 14.9819283 },
+    { "lat": 51.1501007, "lon": 14.9825833 },
+    { "lat": 51.1501176, "lon": 14.9826322 }
+  ],
+  "tags": {
+    "access:delivery": "yes @ (20:00-11:00)",
+    "bicycle": "yes",
+    "foot": "designated",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "Salomonstraße",
+    "surface": "paving_stones",
+    "taxi": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 98941287,
+  "bounds": {
+    "minlat": 51.1501224,
+    "minlon": 14.9851015,
+    "maxlat": 51.1515525,
+    "maxlon": 14.9865235
+  },
+  "geometry": [
+    { "lat": 51.1501224, "lon": 14.9851015 },
+    { "lat": 51.1501650, "lon": 14.9851384 },
+    { "lat": 51.1501889, "lon": 14.9851594 },
+    { "lat": 51.1502065, "lon": 14.9851749 },
+    { "lat": 51.1502183, "lon": 14.9851867 },
+    { "lat": 51.1502279, "lon": 14.9851972 },
+    { "lat": 51.1506778, "lon": 14.9857110 },
+    { "lat": 51.1509015, "lon": 14.9859529 },
+    { "lat": 51.1511672, "lon": 14.9862094 },
+    { "lat": 51.1515008, "lon": 14.9864406 },
+    { "lat": 51.1515298, "lon": 14.9864607 },
+    { "lat": 51.1515389, "lon": 14.9864744 },
+    { "lat": 51.1515478, "lon": 14.9864958 },
+    { "lat": 51.1515525, "lon": 14.9865235 }
+  ],
+  "tags": {
+    "cycleway": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "20",
+    "maxspeed:type": "DE:zone20",
+    "name": "Jakobstraße",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "parking:both:traffic_sign": "DE:314,1053-31,1020-32",
+    "parking:left": "lane",
+    "parking:left:fee:conditional": "yes @ (Mo-Sa 09:00-19:00)",
+    "parking:left:markings": "yes",
+    "parking:left:maxstay": "4 hours @ (Mo-Sa 09:00-19:00);no @ residents",
+    "parking:left:orientation": "parallel",
+    "parking:left:zone": "WP",
+    "parking:right": "street_side",
+    "parking:right:fee": "yes @ (Mo-Sa 09:00-19:00)",
+    "parking:right:maxstay": "4 hours @ (Mo-Sa 09:00-19:00);no @ residents",
+    "parking:right:orientation": "parallel",
+    "parking:right:zone": "WP",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "smoothness": "excellent",
+    "source": "survey",
+    "surface": "asphalt",
+    "width": "2.5"
+  }
+},
+{
+  "type": "way",
+  "id": 98941294,
+  "bounds": {
+    "minlat": 51.1451916,
+    "minlon": 14.9826847,
+    "maxlat": 51.1465055,
+    "maxlon": 14.9862719
+  },
+  "geometry": [
+    { "lat": 51.1465055, "lon": 14.9826847 },
+    { "lat": 51.1464895, "lon": 14.9827294 },
+    { "lat": 51.1462383, "lon": 14.9833880 },
+    { "lat": 51.1460604, "lon": 14.9838844 },
+    { "lat": 51.1459751, "lon": 14.9841165 },
+    { "lat": 51.1451916, "lon": 14.9862719 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:right": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Bahnhofstraße",
+    "parking:left": "street_side",
+    "parking:left:authentication:disc:conditional": "no @ (Mo-Fr 00:00-09:00,17:00-24:00)",
+    "parking:left:maxstay": "2 hours",
+    "parking:left:maxstay:conditional": "no @ (Mo-Fr 00:00-09:00,17:00-24:00)",
+    "parking:left:orientation": "parallel",
+    "parking:left:traffic_sign": "DE:314,1040-32,1042-33,1020-32",
+    "parking:left:zone": "WP",
+    "parking:right": "no",
+    "parking:right:authentication:disc": "yes",
+    "parking:right:restriction": "no_parking",
+    "parking:right:traffic_sign": "DE:286",
+    "ref": "S 125",
+    "sidewalk": "both",
+    "sidewalk:left:surface": "paving_stones",
+    "sidewalk:right:surface": "asphalt",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 159480936,
+  "bounds": {
+    "minlat": 51.1475361,
+    "minlon": 14.9782429,
+    "maxlat": 51.1480594,
+    "maxlon": 14.9797254
+  },
+  "geometry": [
+    { "lat": 51.1480594, "lon": 14.9782429 },
+    { "lat": 51.1479757, "lon": 14.9784799 },
+    { "lat": 51.1477965, "lon": 14.9789877 },
+    { "lat": 51.1477236, "lon": 14.9791943 },
+    { "lat": 51.1476255, "lon": 14.9794720 },
+    { "lat": 51.1475586, "lon": 14.9796617 },
+    { "lat": 51.1475361, "lon": 14.9797254 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "cycleway:left:lane": "advisory",
+    "cycleway:right": "track",
+    "highway": "secondary",
+    "lane_markings": "yes",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Bahnhofstraße",
+    "ref": "S 125",
+    "sidewalk:both:surface": "paving_stones",
+    "sidewalk:left": "yes",
+    "sidewalk:right": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 189010396,
+  "bounds": {
+    "minlat": 51.1485598,
+    "minlon": 14.9766934,
+    "maxlat": 51.1487511,
+    "maxlon": 14.9770666
+  },
+  "geometry": [
+    { "lat": 51.1487511, "lon": 14.9766934 },
+    { "lat": 51.1485598, "lon": 14.9770666 }
+  ],
+  "tags": {
+    "cycleway:both": "lane",
+    "cycleway:both:lane": "advisory",
+    "highway": "secondary",
+    "lane_markings": "no",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Bahnhofstraße",
+    "ref": "S 125",
+    "sidewalk:both:surface": "paving_stones",
+    "sidewalk:left": "yes",
+    "sidewalk:right": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 189010575,
+  "bounds": {
+    "minlat": 51.1487511,
+    "minlon": 14.9760375,
+    "maxlat": 51.1490874,
+    "maxlon": 14.9766934
+  },
+  "geometry": [
+    { "lat": 51.1490874, "lon": 14.9760375 },
+    { "lat": 51.1490056, "lon": 14.9761965 },
+    { "lat": 51.1487511, "lon": 14.9766934 }
+  ],
+  "tags": {
+    "cycleway": "lane",
+    "cycleway:both:lane": "advisory",
+    "highway": "secondary",
+    "lane_markings": "no",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Bahnhofstraße",
+    "ref": "S 125",
+    "sidewalk:both:surface": "paving_stones",
+    "sidewalk:left": "yes",
+    "sidewalk:right": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 242841058,
+  "bounds": {
+    "minlat": 51.1496863,
+    "minlon": 14.9822242,
+    "maxlat": 51.1498341,
+    "maxlon": 14.9823912
+  },
+  "geometry": [
+    { "lat": 51.1496863, "lon": 14.9822242 },
+    { "lat": 51.1498341, "lon": 14.9823912 }
+  ],
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "departures_board": "timetable",
+    "highway": "platform",
+    "lit": "no",
+    "name": "Görlitz Hospitalstraße",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref:IFOPT": "de:14626:8884",
+    "shelter": "no",
+    "tactile_paving": "no",
+    "tram": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 242841059,
+  "bounds": {
+    "minlat": 51.1495668,
+    "minlon": 14.9819198,
+    "maxlat": 51.1497265,
+    "maxlon": 14.9821086
+  },
+  "geometry": [
+    { "lat": 51.1495668, "lon": 14.9819198 },
+    { "lat": 51.1497265, "lon": 14.9821086 }
+  ],
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "departures_board": "timetable",
+    "highway": "platform",
+    "lit": "no",
+    "name": "Görlitz Hospitalstraße",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref:IFOPT": "de:14626:8884",
+    "shelter": "yes",
+    "tactile_paving": "no",
+    "tram": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 654287939,
+  "bounds": {
+    "minlat": 51.1496973,
+    "minlon": 14.9757045,
+    "maxlat": 51.1498839,
+    "maxlon": 14.9760837
+  },
+  "geometry": [
+    { "lat": 51.1496973, "lon": 14.9757045 },
+    { "lat": 51.1498732, "lon": 14.9760637 },
+    { "lat": 51.1498839, "lon": 14.9760837 }
+  ],
+  "tags": {
+    "cycleway:both": "lane",
+    "cycleway:both:lane": "advisory",
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxspeed:type": "DE:urban",
+    "name": "Krölstraße",
+    "parking:both": "street_side",
+    "parking:both:fee": "no",
+    "parking:both:markings": "yes",
+    "parking:both:orientation": "parallel",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 749712714,
+  "bounds": {
+    "minlat": 51.1469094,
+    "minlon": 14.9797254,
+    "maxlat": 51.1475361,
+    "maxlon": 14.9814871
+  },
+  "geometry": [
+    { "lat": 51.1475361, "lon": 14.9797254 },
+    { "lat": 51.1474990, "lon": 14.9798315 },
+    { "lat": 51.1474788, "lon": 14.9798895 },
+    { "lat": 51.1474558, "lon": 14.9799560 },
+    { "lat": 51.1470682, "lon": 14.9810780 },
+    { "lat": 51.1470516, "lon": 14.9811208 },
+    { "lat": 51.1469094, "lon": 14.9814871 }
+  ],
+  "tags": {
+    "cycleway:both": "lane",
+    "cycleway:both:lane": "advisory",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Bahnhofstraße",
+    "ref": "S 125",
+    "sidewalk": "left",
+    "sidewalk:left:surface": "paving_stones",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 904578114,
+  "bounds": {
+    "minlat": 51.1516388,
+    "minlon": 14.9797637,
+    "maxlat": 51.1518718,
+    "maxlon": 14.9802325
+  },
+  "geometry": [
+    { "lat": 51.1516388, "lon": 14.9797637 },
+    { "lat": 51.1517396, "lon": 14.9799665 },
+    { "lat": 51.1518718, "lon": 14.9802325 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxspeed:type": "DE:urban",
+    "name": "Krölstraße",
+    "oneway": "no",
+    "parking:both": "no",
+    "parking:both:restriction": "no_stopping",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 906642761,
+  "bounds": {
+    "minlat": 51.1502221,
+    "minlon": 14.9768054,
+    "maxlat": 51.1510344,
+    "maxlon": 14.9785408
+  },
+  "geometry": [
+    { "lat": 51.1502221, "lon": 14.9768054 },
+    { "lat": 51.1503113, "lon": 14.9769948 },
+    { "lat": 51.1503156, "lon": 14.9770041 },
+    { "lat": 51.1504383, "lon": 14.9772699 },
+    { "lat": 51.1505041, "lon": 14.9774124 },
+    { "lat": 51.1505703, "lon": 14.9775533 },
+    { "lat": 51.1509866, "lon": 14.9784391 },
+    { "lat": 51.1510344, "lon": 14.9785408 }
+  ],
+  "tags": {
+    "cycleway:both": "lane",
+    "cycleway:both:lane": "exclusive",
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxspeed:type": "DE:urban",
+    "name": "Krölstraße",
+    "parking:both": "street_side",
+    "parking:both:fee": "no",
+    "parking:both:markings": "yes",
+    "parking:both:orientation": "parallel",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 906642762,
+  "bounds": {
+    "minlat": 51.1512356,
+    "minlon": 14.9789662,
+    "maxlat": 51.1516388,
+    "maxlon": 14.9797637
+  },
+  "geometry": [
+    { "lat": 51.1512356, "lon": 14.9789662 },
+    { "lat": 51.1514061, "lon": 14.9793035 },
+    { "lat": 51.1515732, "lon": 14.9796340 },
+    { "lat": 51.1516388, "lon": 14.9797637 }
+  ],
+  "tags": {
+    "cycleway:both": "lane",
+    "cycleway:both:lane": "exclusive",
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxspeed:type": "DE:urban",
+    "name": "Krölstraße",
+    "parking:left": "no",
+    "parking:left:restriction": "no_stopping",
+    "parking:right": "no",
+    "parking:right:restriction": "no_parking",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 915995457,
+  "bounds": {
+    "minlat": 51.1510344,
+    "minlon": 14.9785408,
+    "maxlat": 51.1512356,
+    "maxlon": 14.9789662
+  },
+  "geometry": [
+    { "lat": 51.1510344, "lon": 14.9785408 },
+    { "lat": 51.1511499, "lon": 14.9787851 },
+    { "lat": 51.1512356, "lon": 14.9789662 }
+  ],
+  "tags": {
+    "cycleway:both": "lane",
+    "cycleway:both:lane": "exclusive",
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxspeed:type": "DE:urban",
+    "name": "Krölstraße",
+    "parking:left": "no",
+    "parking:left:restriction:reason": "cycleway",
+    "parking:right": "street_side",
+    "parking:right:fee": "no",
+    "parking:right:markings": "yes",
+    "parking:right:orientation": "parallel",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 915995458,
+  "bounds": {
+    "minlat": 51.1498839,
+    "minlon": 14.9760837,
+    "maxlat": 51.1502221,
+    "maxlon": 14.9768054
+  },
+  "geometry": [
+    { "lat": 51.1498839, "lon": 14.9760837 },
+    { "lat": 51.1499615, "lon": 14.9762460 },
+    { "lat": 51.1499736, "lon": 14.9762695 },
+    { "lat": 51.1500299, "lon": 14.9763923 },
+    { "lat": 51.1502221, "lon": 14.9768054 }
+  ],
+  "tags": {
+    "cycleway:both": "lane",
+    "cycleway:both:lane": "exclusive",
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxspeed:type": "DE:urban",
+    "name": "Krölstraße",
+    "parking:left": "street_side",
+    "parking:left:fee": "no",
+    "parking:left:markings": "yes",
+    "parking:left:orientation": "parallel",
+    "parking:right": "no",
+    "parking:right:restriction": "no_stopping",
+    "sidewalk": "both",
+    "sidewalk:left:surface": "paving_stones",
+    "sidewalk:right:surface": "sett",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 929241433,
+  "bounds": {
+    "minlat": 51.1486669,
+    "minlon": 14.9834866,
+    "maxlat": 51.1494167,
+    "maxlon": 14.9842912
+  },
+  "geometry": [
+    { "lat": 51.1486669, "lon": 14.9834866 },
+    { "lat": 51.1494167, "lon": 14.9842912 }
+  ],
+  "tags": {
+    "cycleway": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "maxspeed:type": "DE:zone30",
+    "name": "Jakobstraße",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "parking:both": "street_side",
+    "parking:both:authentication:ticket": "yes",
+    "parking:both:fee": "yes @ (Mo-Sa 09:00-19:00)",
+    "parking:both:maxstay": "4 hours @ (Mo-Sa 09:00-19:00);no @ residents",
+    "parking:both:orientation": "parallel",
+    "parking:both:traffic_sign": "DE:314,1053-31,1020-32",
+    "parking:both:zone": "WP",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "smoothness": "excellent",
+    "source": "survey",
+    "surface": "asphalt",
+    "width": "2.5"
+  }
+},
+{
+  "type": "way",
+  "id": 929241434,
+  "bounds": {
+    "minlat": 51.1467858,
+    "minlon": 14.9821246,
+    "maxlat": 51.1486669,
+    "maxlon": 14.9834866
+  },
+  "geometry": [
+    { "lat": 51.1467858, "lon": 14.9821246 },
+    { "lat": 51.1468352, "lon": 14.9821449 },
+    { "lat": 51.1468616, "lon": 14.9821574 },
+    { "lat": 51.1473775, "lon": 14.9824807 },
+    { "lat": 51.1475163, "lon": 14.9825581 },
+    { "lat": 51.1480241, "lon": 14.9828347 },
+    { "lat": 51.1481659, "lon": 14.9829456 },
+    { "lat": 51.1482689, "lon": 14.9830457 },
+    { "lat": 51.1486669, "lon": 14.9834866 }
+  ],
+  "tags": {
+    "cycleway": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "maxspeed:type": "DE:zone30",
+    "name": "Jakobstraße",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "parking:both": "street_side",
+    "parking:both:authentication:ticket": "yes",
+    "parking:both:fee": "yes @ (Mo-Sa 09:00-19:00)",
+    "parking:both:maxstay": "4 hours @ (Mo-Sa 09:00-19:00);no @ residents",
+    "parking:both:orientation": "parallel",
+    "parking:both:traffic_sign": "DE:314,1053-31,1020-32",
+    "parking:both:zone": "WP",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "smoothness": "excellent",
+    "source": "survey",
+    "surface": "asphalt",
+    "width": "2.5"
+  }
+},
+{
+  "type": "way",
+  "id": 935611259,
+  "bounds": {
+    "minlat": 51.1505041,
+    "minlon": 14.9756318,
+    "maxlat": 51.1522971,
+    "maxlon": 14.9774124
+  },
+  "geometry": [
+    { "lat": 51.1522971, "lon": 14.9756318 },
+    { "lat": 51.1506005, "lon": 14.9773167 },
+    { "lat": 51.1505628, "lon": 14.9773542 },
+    { "lat": 51.1505041, "lon": 14.9774124 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "maxspeed:type": "DE:zone30",
+    "name": "Leipziger Straße",
+    "name:etymology:wikidata": "Q2079",
+    "parking:left": "lane",
+    "parking:left:access": "private",
+    "parking:left:orientation": "parallel",
+    "parking:left:restriction": "no_parking;no @ resiedents",
+    "parking:left:traffic_sign": "DE:286,1020-32",
+    "parking:left:zone": "LP",
+    "parking:right": "lane",
+    "parking:right:fee": "no",
+    "parking:right:orientation": "parallel",
+    "sidewalk": "both",
+    "sidewalk:left:surface": "paving_stones",
+    "sidewalk:right:surface": "sett",
+    "surface": "asphalt",
+    "width": "7.5"
+  }
+},
+{
+  "type": "way",
+  "id": 996959558,
+  "bounds": {
+    "minlat": 51.1483430,
+    "minlon": 14.9770666,
+    "maxlat": 51.1485598,
+    "maxlon": 14.9775518
+  },
+  "geometry": [
+    { "lat": 51.1483430, "lon": 14.9775518 },
+    { "lat": 51.1483485, "lon": 14.9775126 },
+    { "lat": 51.1483542, "lon": 14.9774839 },
+    { "lat": 51.1483629, "lon": 14.9774560 },
+    { "lat": 51.1483734, "lon": 14.9774296 },
+    { "lat": 51.1483994, "lon": 14.9773772 },
+    { "lat": 51.1485598, "lon": 14.9770666 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Bahnhofstraße",
+    "oneway": "yes",
+    "ref": "S 125",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 996959559,
+  "bounds": {
+    "minlat": 51.1482554,
+    "minlon": 14.9770666,
+    "maxlat": 51.1485598,
+    "maxlon": 14.9774042
+  },
+  "geometry": [
+    { "lat": 51.1485598, "lon": 14.9770666 },
+    { "lat": 51.1483854, "lon": 14.9772742 },
+    { "lat": 51.1483562, "lon": 14.9773116 },
+    { "lat": 51.1483238, "lon": 14.9773508 },
+    { "lat": 51.1483034, "lon": 14.9773778 },
+    { "lat": 51.1482887, "lon": 14.9773928 },
+    { "lat": 51.1482731, "lon": 14.9774001 },
+    { "lat": 51.1482554, "lon": 14.9774042 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Bahnhofstraße",
+    "oneway": "yes",
+    "ref": "S 125",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 996959560,
+  "bounds": {
+    "minlat": 51.1480594,
+    "minlon": 14.9776957,
+    "maxlat": 51.1481408,
+    "maxlon": 14.9782429
+  },
+  "geometry": [
+    { "lat": 51.1481403, "lon": 14.9776957 },
+    { "lat": 51.1481408, "lon": 14.9777394 },
+    { "lat": 51.1481393, "lon": 14.9777881 },
+    { "lat": 51.1481381, "lon": 14.9778072 },
+    { "lat": 51.1481370, "lon": 14.9778246 },
+    { "lat": 51.1481334, "lon": 14.9778646 },
+    { "lat": 51.1481235, "lon": 14.9779317 },
+    { "lat": 51.1481093, "lon": 14.9780112 },
+    { "lat": 51.1480594, "lon": 14.9782429 }
+  ],
+  "tags": {
+    "cycleway:left": "no",
+    "cycleway:right": "lane",
+    "cycleway:right:lane": "advisory",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Bahnhofstraße",
+    "oneway": "yes",
+    "ref": "S 125",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 996959561,
+  "bounds": {
+    "minlat": 51.1480594,
+    "minlon": 14.9777603,
+    "maxlat": 51.1482548,
+    "maxlon": 14.9782429
+  },
+  "geometry": [
+    { "lat": 51.1480594, "lon": 14.9782429 },
+    { "lat": 51.1481275, "lon": 14.9780994 },
+    { "lat": 51.1481492, "lon": 14.9780512 },
+    { "lat": 51.1481683, "lon": 14.9780035 },
+    { "lat": 51.1481758, "lon": 14.9779817 },
+    { "lat": 51.1481832, "lon": 14.9779600 },
+    { "lat": 51.1481974, "lon": 14.9779085 },
+    { "lat": 51.1482123, "lon": 14.9778557 },
+    { "lat": 51.1482168, "lon": 14.9778408 },
+    { "lat": 51.1482214, "lon": 14.9778258 },
+    { "lat": 51.1482310, "lon": 14.9778010 },
+    { "lat": 51.1482403, "lon": 14.9777824 },
+    { "lat": 51.1482548, "lon": 14.9777603 }
+  ],
+  "tags": {
+    "cycleway:left": "no",
+    "cycleway:right": "lane",
+    "cycleway:right:lane": "advisory",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Bahnhofstraße",
+    "oneway": "yes",
+    "ref": "S 125",
+    "sidewalk": "right",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 996959562,
+  "bounds": {
+    "minlat": 51.1482808,
+    "minlon": 14.9777458,
+    "maxlat": 51.1485374,
+    "maxlon": 14.9780870
+  },
+  "geometry": [
+    { "lat": 51.1482808, "lon": 14.9777458 },
+    { "lat": 51.1483007, "lon": 14.9777507 },
+    { "lat": 51.1483201, "lon": 14.9777558 },
+    { "lat": 51.1483427, "lon": 14.9777689 },
+    { "lat": 51.1483587, "lon": 14.9777829 },
+    { "lat": 51.1483647, "lon": 14.9777881 },
+    { "lat": 51.1483867, "lon": 14.9778123 },
+    { "lat": 51.1484239, "lon": 14.9778568 },
+    { "lat": 51.1484489, "lon": 14.9778938 },
+    { "lat": 51.1484735, "lon": 14.9779363 },
+    { "lat": 51.1484896, "lon": 14.9779691 },
+    { "lat": 51.1485374, "lon": 14.9780870 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "maxspeed:type": "DE:zone30",
+    "name": "Salomonstraße",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt",
+    "width": "3.5"
+  }
+},
+{
+  "type": "way",
+  "id": 996959563,
+  "bounds": {
+    "minlat": 51.1483439,
+    "minlon": 14.9776030,
+    "maxlat": 51.1485374,
+    "maxlon": 14.9780870
+  },
+  "geometry": [
+    { "lat": 51.1485374, "lon": 14.9780870 },
+    { "lat": 51.1485090, "lon": 14.9779462 },
+    { "lat": 51.1484908, "lon": 14.9778723 },
+    { "lat": 51.1484767, "lon": 14.9778302 },
+    { "lat": 51.1484618, "lon": 14.9777932 },
+    { "lat": 51.1484538, "lon": 14.9777772 },
+    { "lat": 51.1484471, "lon": 14.9777638 },
+    { "lat": 51.1484256, "lon": 14.9777311 },
+    { "lat": 51.1483858, "lon": 14.9776824 },
+    { "lat": 51.1483708, "lon": 14.9776618 },
+    { "lat": 51.1483605, "lon": 14.9776440 },
+    { "lat": 51.1483529, "lon": 14.9776286 },
+    { "lat": 51.1483439, "lon": 14.9776030 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "maxspeed:type": "DE:zone30",
+    "name": "Salomonstraße",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt",
+    "width": "3.5"
+  }
+},
+{
+  "type": "way",
+  "id": 1138143290,
+  "bounds": {
+    "minlat": 51.1495653,
+    "minlon": 14.9844624,
+    "maxlat": 51.1500541,
+    "maxlon": 14.9850262
+  },
+  "geometry": [
+    { "lat": 51.1495653, "lon": 14.9844624 },
+    { "lat": 51.1500541, "lon": 14.9850262 }
+  ],
+  "tags": {
+    "cycleway": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "maxspeed:type": "DE:zone30",
+    "name": "Jakobstraße",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "parking:both": "street_side",
+    "parking:both:authentication:ticket": "yes",
+    "parking:both:fee": "yes @ (Mo-Sa 09:00-19:00)",
+    "parking:both:maxstay": "4 hours @ (Mo-Sa 09:00-19:00);no @ residents",
+    "parking:both:orientation": "parallel",
+    "parking:both:traffic_sign": "DE:314,1053-31,1020-32",
+    "parking:both:zone": "WP",
+    "sidewalk:both:surface": "paving_stones",
+    "sidewalk:left": "yes",
+    "sidewalk:right": "separate",
+    "smoothness": "excellent",
+    "source": "survey",
+    "surface": "asphalt",
+    "width": "2.5"
+  }
+},
+{
+  "type": "way",
+  "id": 1174890399,
+  "bounds": {
+    "minlat": 51.1511833,
+    "minlon": 14.9797637,
+    "maxlat": 51.1516388,
+    "maxlon": 14.9806907
+  },
+  "geometry": [
+    { "lat": 51.1516388, "lon": 14.9797637 },
+    { "lat": 51.1515513, "lon": 14.9799487 },
+    { "lat": 51.1515407, "lon": 14.9799711 },
+    { "lat": 51.1511833, "lon": 14.9806907 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "maxspeed:type": "DE:zone30",
+    "name": "Hospitalstraße",
+    "parking:left": "no",
+    "parking:left:restriction": "no_parking",
+    "parking:left:traffic_sign": "DE:286",
+    "parking:right": "lane",
+    "parking:right:authentication:ticket": "yes",
+    "parking:right:fee": "yes @ (Mo-Sa 09:00-19:00)",
+    "parking:right:maxstay": "4 hours @ (Mo-Sa 09:00-19:00);no @ residents",
+    "parking:right:orientation": "parallel",
+    "parking:right:traffic_sign": "DE:314,1053-31,1020-32",
+    "parking:right:zone": "BP",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1175762034,
+  "bounds": {
+    "minlat": 51.1494167,
+    "minlon": 14.9827230,
+    "maxlat": 51.1501940,
+    "maxlon": 14.9842912
+  },
+  "geometry": [
+    { "lat": 51.1501940, "lon": 14.9827230 },
+    { "lat": 51.1501844, "lon": 14.9827424 },
+    { "lat": 51.1501699, "lon": 14.9827717 },
+    { "lat": 51.1501660, "lon": 14.9827796 },
+    { "lat": 51.1501522, "lon": 14.9828073 },
+    { "lat": 51.1494167, "lon": 14.9842912 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "maxspeed:type": "DE:zone30",
+    "name": "Hospitalstraße",
+    "parking:both": "lane",
+    "parking:both:authentication:ticket": "yes",
+    "parking:both:fee": "yes @ (Mo-Sa 09:00-19:00)",
+    "parking:both:maxstay": "4 hours @ (Mo-Sa 09:00-19:00);no @ residents",
+    "parking:both:orientation": "parallel",
+    "parking:both:traffic_sign": "DE:314,1053-31,1020-32",
+    "parking:both:zone": "WP",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1222070959,
+  "bounds": {
+    "minlat": 51.1501940,
+    "minlon": 14.9827051,
+    "maxlat": 51.1502027,
+    "maxlon": 14.9827230
+  },
+  "geometry": [
+    { "lat": 51.1502027, "lon": 14.9827051 },
+    { "lat": 51.1501940, "lon": 14.9827230 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "maxspeed:type": "DE:zone30",
+    "name": "Hospitalstraße",
+    "parking:both": "lane",
+    "parking:both:authentication:ticket": "yes",
+    "parking:both:fee": "no",
+    "parking:both:fee:conditional": "yes @ (Mo-Sa 09:00-19:00)",
+    "parking:both:maxstay:conditional": "4 hours @ (Mo-Sa 09:00-19:00); no @ residents",
+    "parking:both:orientation": "parallel",
+    "parking:both:traffic_sign": "DE:314,1053-31,1020-32",
+    "parking:both:zone": "BP",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1246089435,
+  "bounds": {
+    "minlat": 51.1494167,
+    "minlon": 14.9842912,
+    "maxlat": 51.1495653,
+    "maxlon": 14.9844624
+  },
+  "geometry": [
+    { "lat": 51.1494167, "lon": 14.9842912 },
+    { "lat": 51.1495200, "lon": 14.9844102 },
+    { "lat": 51.1495653, "lon": 14.9844624 }
+  ],
+  "tags": {
+    "cycleway": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "maxspeed:type": "DE:zone30",
+    "name": "Jakobstraße",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "parking:both": "no",
+    "sidewalk:both:surface": "paving_stones",
+    "sidewalk:left": "yes",
+    "sidewalk:right": "separate",
+    "smoothness": "excellent",
+    "source": "survey",
+    "surface": "asphalt",
+    "width": "2.5"
+  }
+},
+{
+  "type": "way",
+  "id": 1246089436,
+  "bounds": {
+    "minlat": 51.1500541,
+    "minlon": 14.9850262,
+    "maxlat": 51.1501224,
+    "maxlon": 14.9851015
+  },
+  "geometry": [
+    { "lat": 51.1500541, "lon": 14.9850262 },
+    { "lat": 51.1501224, "lon": 14.9851015 }
+  ],
+  "tags": {
+    "cycleway": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "maxspeed:type": "DE:zone30",
+    "name": "Jakobstraße",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "parking:both": "no",
+    "sidewalk:both:surface": "paving_stones",
+    "sidewalk:left": "yes",
+    "sidewalk:right": "separate",
+    "smoothness": "excellent",
+    "source": "survey",
+    "surface": "asphalt",
+    "width": "2.5"
+  }
+},
+{
+  "type": "way",
+  "id": 1288904130,
+  "bounds": {
+    "minlat": 51.1465055,
+    "minlon": 14.9822016,
+    "maxlat": 51.1465877,
+    "maxlon": 14.9826847
+  },
+  "geometry": [
+    { "lat": 51.1465781, "lon": 14.9822016 },
+    { "lat": 51.1465841, "lon": 14.9822331 },
+    { "lat": 51.1465877, "lon": 14.9822726 },
+    { "lat": 51.1465867, "lon": 14.9823265 },
+    { "lat": 51.1465832, "lon": 14.9823560 },
+    { "lat": 51.1465809, "lon": 14.9823752 },
+    { "lat": 51.1465789, "lon": 14.9823885 },
+    { "lat": 51.1465670, "lon": 14.9824387 },
+    { "lat": 51.1465462, "lon": 14.9825211 },
+    { "lat": 51.1465055, "lon": 14.9826847 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Bahnhofstraße",
+    "oneway": "yes",
+    "ref": "S 125",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1288904131,
+  "bounds": {
+    "minlat": 51.1465055,
+    "minlon": 14.9822500,
+    "maxlat": 51.1467145,
+    "maxlon": 14.9826847
+  },
+  "geometry": [
+    { "lat": 51.1465055, "lon": 14.9826847 },
+    { "lat": 51.1465550, "lon": 14.9825718 },
+    { "lat": 51.1466087, "lon": 14.9824481 },
+    { "lat": 51.1466206, "lon": 14.9824208 },
+    { "lat": 51.1466523, "lon": 14.9823541 },
+    { "lat": 51.1466860, "lon": 14.9822955 },
+    { "lat": 51.1467145, "lon": 14.9822500 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Bahnhofstraße",
+    "oneway": "yes",
+    "ref": "S 125",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1288921065,
+  "bounds": {
+    "minlat": 51.1467803,
+    "minlon": 14.9814871,
+    "maxlat": 51.1469094,
+    "maxlon": 14.9819892
+  },
+  "geometry": [
+    { "lat": 51.1467803, "lon": 14.9819892 },
+    { "lat": 51.1467841, "lon": 14.9819404 },
+    { "lat": 51.1467935, "lon": 14.9818932 },
+    { "lat": 51.1467992, "lon": 14.9818730 },
+    { "lat": 51.1468084, "lon": 14.9818374 },
+    { "lat": 51.1468201, "lon": 14.9817997 },
+    { "lat": 51.1469094, "lon": 14.9814871 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Bahnhofstraße",
+    "oneway": "yes",
+    "ref": "S 125",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1288921066,
+  "bounds": {
+    "minlat": 51.1467097,
+    "minlon": 14.9814871,
+    "maxlat": 51.1469094,
+    "maxlon": 14.9818846
+  },
+  "geometry": [
+    { "lat": 51.1469094, "lon": 14.9814871 },
+    { "lat": 51.1467896, "lon": 14.9817502 },
+    { "lat": 51.1467711, "lon": 14.9817899 },
+    { "lat": 51.1467526, "lon": 14.9818293 },
+    { "lat": 51.1467459, "lon": 14.9818429 },
+    { "lat": 51.1467289, "lon": 14.9818681 },
+    { "lat": 51.1467097, "lon": 14.9818846 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Bahnhofstraße",
+    "oneway": "yes",
+    "ref": "S 125",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1288921073,
+  "bounds": {
+    "minlat": 51.1491612,
+    "minlon": 14.9754672,
+    "maxlat": 51.1494260,
+    "maxlon": 14.9758939
+  },
+  "geometry": [
+    { "lat": 51.1491612, "lon": 14.9758939 },
+    { "lat": 51.1492293, "lon": 14.9757808 },
+    { "lat": 51.1492844, "lon": 14.9756832 },
+    { "lat": 51.1493161, "lon": 14.9756224 },
+    { "lat": 51.1493333, "lon": 14.9755895 },
+    { "lat": 51.1493680, "lon": 14.9755168 },
+    { "lat": 51.1493892, "lon": 14.9754904 },
+    { "lat": 51.1494260, "lon": 14.9754672 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Bahnhofstraße",
+    "oneway": "yes",
+    "ref": "S 125",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1288921074,
+  "bounds": {
+    "minlat": 51.1491612,
+    "minlon": 14.9753534,
+    "maxlat": 51.1493261,
+    "maxlon": 14.9758939
+  },
+  "geometry": [
+    { "lat": 51.1493261, "lon": 14.9753534 },
+    { "lat": 51.1493232, "lon": 14.9754366 },
+    { "lat": 51.1493171, "lon": 14.9754753 },
+    { "lat": 51.1493080, "lon": 14.9755082 },
+    { "lat": 51.1492931, "lon": 14.9755462 },
+    { "lat": 51.1492255, "lon": 14.9757271 },
+    { "lat": 51.1491612, "lon": 14.9758939 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Bahnhofstraße",
+    "oneway": "yes",
+    "ref": "S 125",
+    "sidewalk:right": "separate",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1288927599,
+  "bounds": {
+    "minlat": 51.1490874,
+    "minlon": 14.9758939,
+    "maxlat": 51.1491612,
+    "maxlon": 14.9760375
+  },
+  "geometry": [
+    { "lat": 51.1491612, "lon": 14.9758939 },
+    { "lat": 51.1490874, "lon": 14.9760375 }
+  ],
+  "tags": {
+    "cycleway:both": "lane",
+    "cycleway:both:lane": "advisory",
+    "highway": "secondary",
+    "lane_markings": "no",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Bahnhofstraße",
+    "ref": "S 125",
+    "sidewalk:both:surface": "paving_stones",
+    "sidewalk:left": "yes",
+    "sidewalk:right": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1288927604,
+  "bounds": {
+    "minlat": 51.1495464,
+    "minlon": 14.9752946,
+    "maxlat": 51.1496973,
+    "maxlon": 14.9757045
+  },
+  "geometry": [
+    { "lat": 51.1496973, "lon": 14.9757045 },
+    { "lat": 51.1496551, "lon": 14.9755813 },
+    { "lat": 51.1496246, "lon": 14.9755278 },
+    { "lat": 51.1496067, "lon": 14.9754965 },
+    { "lat": 51.1495990, "lon": 14.9754818 },
+    { "lat": 51.1495672, "lon": 14.9754218 },
+    { "lat": 51.1495540, "lon": 14.9753703 },
+    { "lat": 51.1495464, "lon": 14.9752946 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxspeed:type": "DE:urban",
+    "name": "Krölstraße",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1288927605,
+  "bounds": {
+    "minlat": 51.1494594,
+    "minlon": 14.9754618,
+    "maxlat": 51.1496973,
+    "maxlon": 14.9757045
+  },
+  "geometry": [
+    { "lat": 51.1494594, "lon": 14.9754618 },
+    { "lat": 51.1494929, "lon": 14.9754670 },
+    { "lat": 51.1495174, "lon": 14.9754810 },
+    { "lat": 51.1495442, "lon": 14.9755194 },
+    { "lat": 51.1495617, "lon": 14.9755443 },
+    { "lat": 51.1496250, "lon": 14.9756354 },
+    { "lat": 51.1496973, "lon": 14.9757045 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxspeed:type": "DE:urban",
+    "name": "Krölstraße",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1288927606,
+  "bounds": {
+    "minlat": 51.1495422,
+    "minlon": 14.9747570,
+    "maxlat": 51.1496959,
+    "maxlon": 14.9752329
+  },
+  "geometry": [
+    { "lat": 51.1495422, "lon": 14.9752329 },
+    { "lat": 51.1495486, "lon": 14.9751685 },
+    { "lat": 51.1495623, "lon": 14.9751083 },
+    { "lat": 51.1495734, "lon": 14.9750820 },
+    { "lat": 51.1495914, "lon": 14.9750390 },
+    { "lat": 51.1496393, "lon": 14.9749252 },
+    { "lat": 51.1496616, "lon": 14.9748616 },
+    { "lat": 51.1496959, "lon": 14.9747570 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lane_markings": "no",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxspeed:type": "DE:urban",
+    "name": "Bahnhofstraße",
+    "oneway": "yes",
+    "ref": "S 125",
+    "sidewalk": "left",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1288927607,
+  "bounds": {
+    "minlat": 51.1494684,
+    "minlon": 14.9747570,
+    "maxlat": 51.1496959,
+    "maxlon": 14.9751090
+  },
+  "geometry": [
+    { "lat": 51.1496959, "lon": 14.9747570 },
+    { "lat": 51.1495999, "lon": 14.9748935 },
+    { "lat": 51.1495674, "lon": 14.9749560 },
+    { "lat": 51.1495480, "lon": 14.9749915 },
+    { "lat": 51.1495155, "lon": 14.9750560 },
+    { "lat": 51.1494919, "lon": 14.9750856 },
+    { "lat": 51.1494684, "lon": 14.9751090 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lane_markings": "no",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxspeed:type": "DE:urban",
+    "name": "Bahnhofstraße",
+    "oneway": "yes",
+    "ref": "S 125",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+}
+
+  ]
+}
