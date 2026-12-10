@@ -9,7 +9,7 @@ subtitle: "Project development report, interim stage (December 2026)"
 
 Module *Ecological and Revitalizing Urban Transformation* (UWMRN 2.7 / ESS 2.27), TU Dresden / IHI Zittau, winter semester 2026/27. Interim presentation 15 December 2026.
 
-How to read this report: every number is marked by where it comes from. **[D]** = from data (OpenStreetMap, official documents, standards). **[E]** = our own estimate, with the method shown. **[A]** = assumption we still have to check on site. **[T]** = a target we propose. The 3D simulation (`index.html` in this repository) uses the same numbers.
+How to read this report: every number is marked by where it comes from. **[D]** = from data (OpenStreetMap, official documents, standards). **[E]** = our own estimate, with the method shown. **[A]** = assumption we still have to check on site. **[T]** = a target we propose. The interactive 3D simulation (https://go-goerlitz-go.vercel.app) uses the same numbers.
 
 ## 1. Summary
 
